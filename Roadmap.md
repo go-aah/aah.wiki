@@ -12,6 +12,10 @@ It defines the priority, `Must-To-Have` surely makes it to aah framework before/
 - [ ] Websocket
 - [ ] Cookie, Session and Session Store
 - [ ] Security RBAC
+- [ ] Controllers `Namespace` or `Sub Package` support
+   - Note: currently framework support multiple sub packages with in controllers package. However it has limitations.
+        - You cannot register controller with package into `routes.conf`
+        - Controller Name must be unique even though it reside in sub packages
 - [ ] Sitemap using routes.conf (with exclude filter option, add URL option)
 
 #### Good-To-Have
@@ -20,4 +24,4 @@ It defines the priority, `Must-To-Have` surely makes it to aah framework before/
 - [ ] Request Parameter value mask while logging
 
 
-Share your suggestion or proposal for new feature and improvement via [Github Issues](https://github.com/go-aah/aah/issues)
+Share your suggestion or proposal for new feature and improvement via [aah framework Mailing List](https://groups.google.com/forum/#!forum/aahframework)
