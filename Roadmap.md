@@ -12,6 +12,7 @@ It defines the priority, `Must-To-Have` surely makes it to aah framework before/
 - [ ] Websocket
 - [ ] Cookie, Session and Session Store
 - [ ] Security RBAC
+- [ ] Sitemap using routes.conf (with exclude filter option, add URL option)
 
 #### Good-To-Have
 - [ ] Out-of-the-box third party custom template engine support (amber, pongo2, Jade)
