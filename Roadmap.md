@@ -7,7 +7,7 @@ It defines the priority, `Must-To-Have` surely makes it to aah framework before/
 #### Must-To-Have
 - [ ] Development Hot-Reload (only GOPATH and aah project. --No GOROOT--)
 - [ ] Production Hot-Reload for configs (i18n and routes) and views
-- [ ] Auto Binding for Request to Controllers values
+- [ ] Auto Binding for Request to Controller
 - [ ] Event Listeners
 - [ ] Server-Sent Events (SSE) [reference](https://www.w3.org/TR/2009/WD-eventsource-20091029/)
 - [ ] Websocket
