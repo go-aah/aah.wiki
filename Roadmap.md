@@ -23,6 +23,7 @@ It defines the priority, `Must-To-Have` surely makes it to aah framework before/
 - [ ] Out-of-the-box third party custom template engine support (amber, pongo2, Jade)
 - [ ] Request Access Log
 - [ ] Request Parameter value mask while logging
+- [ ] Add support for `http.Handler` and `http.HanderFunc` in the middleware flow
 
 
 Share your suggestion or proposal for new feature and improvement via [aah framework Mailing List](https://groups.google.com/forum/#!forum/aahframework)
